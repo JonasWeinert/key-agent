@@ -6,6 +6,8 @@ import { fileURLToPath } from "node:url";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const outdir = resolve(process.argv[2] ?? join(here, "dist"));
+// Key installs the locked dependencies outside its vendored source tree.
+const modules = process.env.KEY_AGENT_RUNTIME_MODULES ?? join(here, "node_modules");
 
 const result = await build({
   entryPoints: { "key-agent-runtime": join(here, "src/main.ts"), "key-agent-runtime-lib": join(here, "src/index.ts") },
@@ -21,7 +23,7 @@ const result = await build({
   keepNames: true,
   legalComments: "eof",
   metafile: true,
-  nodePaths: [join(here, "node_modules")],
+  nodePaths: [modules],
   banner: { js: "// key-agent runtime. MIT licence; see LICENSE and THIRD_PARTY_NOTICES." },
   logLevel: "warning",
 });
