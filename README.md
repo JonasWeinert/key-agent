@@ -1,3 +1,11 @@
+# key-agent
+
+**key-agent is an unofficial fork based on the T3 Code source code. It is not affiliated with, endorsed by, or maintained by T3 Tools, Inc.** "T3 Code" and the T3 marks belong to T3 Tools, Inc.; see [TRADEMARK.md](./TRADEMARK.md).
+
+key-agent is being reduced to a headless agent engine for [Key](https://github.com/JonasWeinert). The `main` branch mirrors upstream [pingdotgg/t3code](https://github.com/pingdotgg/t3code); Key's changes live on this `key` branch. The original README follows for reference until the fork is rebranded.
+
+---
+
 <p align="center">
   <a href="https://t3.codes">
     <img src="./assets/prod/t3-black-web-icon-192x192.png" width="80" height="80" alt="T3 Code logo" />
